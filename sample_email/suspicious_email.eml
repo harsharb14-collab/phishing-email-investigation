@@ -1,0 +1,24 @@
+From: "IT Helpdesk" <helpdesk@company-security.test>
+Reply-To: account-review@external-mail.test
+To: analyst@company.test
+Date: Tue, 12 Nov 2026 09:14:00 +0000
+Subject: URGENT: Mailbox access will be suspended
+Message-ID: <training-001@company-security.test>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Employee,
+
+Your mailbox storage has exceeded its limit. Your account will be suspended
+today unless you verify your password immediately.
+
+Review your mailbox here:
+hxxps://mailbox-verify[.]test/login
+
+If you did not request this review, reply to account-review@external-mail.test.
+
+Regards,
+IT Helpdesk
+
+TRAINING NOTE: This is a fictional phishing simulation. The defanged URL
+uses the reserved .test domain and must not be visited.
