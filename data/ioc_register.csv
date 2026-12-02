@@ -1,0 +1,6 @@
+indicator_type,indicator,source,assessment,confidence,disposition
+domain,company-security.test,From address,Lookalike-style sender domain in synthetic sample,Medium,Training-only; reserved .test
+domain,external-mail.test,Reply-To address,Reply destination differs from displayed sender,High,Training-only; reserved .test
+url,hxxps://mailbox-verify[.]test/login,Email body,Credential-verification lure; URL is defanged,High,Do not visit; training-only
+ip,Not present,Email sample,No IP address available in provided sample,Not applicable,No indicator extracted
+attachment,Not present,Email sample,No attachment included,Not applicable,No indicator extracted
